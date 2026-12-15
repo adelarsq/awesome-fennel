@@ -35,6 +35,7 @@
 - [fnx](https://github.com/gbaptista/fnx) - A package manager for the Fennel language.
 - [LilyPad](https://github.com/Lets-Learn-Lua/LilyPad) - helper tool to assist with using the Fennel programming language in Roblox Studio.
 - [Faith](https://git.sr.ht/~technomancy/faith) - The Fennel Advanced Interactive Test Helper
+- [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) - Virtualize and obfuscate `.lua` / Luau source (VM, FSM, weave, flat); GUI, CLI, API, and [VS Code extension](https://github.com/PELock/Lua-Virtualizer-VSCode-Extension).
 
 ## Plugins
 
